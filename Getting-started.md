@@ -1,6 +1,6 @@
 ## Install as dependency
 
-### Step 1 - Maven
+### Step 1
 Add this to your maven pom.xml
 ```
 <repositories>
