@@ -1,6 +1,6 @@
 ## Install as dependency
 
-### Step 1
+### Step 1 - Maven
 Add this to your maven pom.xml
 ```
 <repositories>
@@ -17,6 +17,19 @@ Add this to your maven pom.xml
         <version>-SNAPSHOT</version>
     </dependency>
 </dependencies>
+```
+
+### Step 1 - Gradle
+Add this to your build.gradle:
+```
+repositories {
+  maven {
+    url 'https://jitpack.io'
+  }
+  dependencies {
+    compile group: 'com.github.Be4rJP', name: 'BlockStudio', version: '-SNAPSHOT'
+  }
+}
 ```
 
 ### Step 2
