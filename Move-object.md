@@ -1,6 +1,5 @@
 ### Set direction and move
-Spawned objects can be moved freely.
-The way to move it is as follows.
+Spawned objects can be moved freely. The way to move it is as follows.
 ```Java
 BSObject bsObject; //Spawned BSObject
 
