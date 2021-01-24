@@ -15,3 +15,6 @@ bsObject.setBaseLocation(location);
 bsObject.move(); //MOVE!!
 
 ```
+There are several other ways to specify the orientation of an object.
+
+For other methods, see [here](https://be4rjp.github.io/BlockStudio/javadoc/be4rjp/blockstudio/api/BSObject.html).
