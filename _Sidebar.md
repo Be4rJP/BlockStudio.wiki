@@ -1,5 +1,5 @@
-* [Getting-started](https://github.com/Be4rJP/BlockStudio/wiki/Getting-started)
+* [Getting started](https://github.com/Be4rJP/BlockStudio/wiki/Getting-started)
 * Usage
-    * Spawn objects
-    * Save and load data
-    * Move object
+    * [Spawn objects](https://github.com/Be4rJP/BlockStudio/wiki/Move-objects)
+    * [Save and load data](https://github.com/Be4rJP/BlockStudio/wiki/Save-and-load-data)
+    * [Move object](https://github.com/Be4rJP/BlockStudio/wiki/Move-objects)
