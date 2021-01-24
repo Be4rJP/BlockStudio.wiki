@@ -29,11 +29,10 @@ You can create a BSObject from the created ObjectData and spawn it.
 String objectName;
 Location baseLocation; //Object's center location.
 ObjectData objectData; //Created object data.
-double viewDistance; //Object drawing distance.
 boolean useBukkitArmorStand; //Whether to use BukkitArmorStand. If you specify true for this, you will not be able to move the object asynchronously.
 
 //If you specified true for useBukkitArmorStand, then it will spawn when the BSObject is created.
-BSObject bsObject = api.createObjectFromObjectData(objectName, baseLocation, objectData, viewDistance, useBukkitArmorStand);
+BSObject bsObject = api.createObjectFromObjectData(objectName, baseLocation, objectData, useBukkitArmorStand);
 
 //If you specified false for useBukkitArmorStand, then it will spawn when call this method.
 bsObject.startTaskAsync(40);
