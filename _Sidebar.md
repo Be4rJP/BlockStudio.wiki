@@ -2,3 +2,4 @@
 * Usage
     * Spawn objects
     * Save and load data
+    * Move object
