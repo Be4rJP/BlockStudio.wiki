@@ -1,4 +1,4 @@
 * [Getting-started](https://github.com/Be4rJP/BlockStudio/wiki/Getting-started)
-* Basic usage
+* Usage
     * Spawn objects
-    * Save objects
+    * Save and load object data
