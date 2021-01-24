@@ -5,18 +5,18 @@ Add this to your maven pom.xml
 ```
 <repositories>
     <repository>
-        <id>github</id>
-        <url>https://maven.pkg.github.com/Be4rJP/BlockStudio</url>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
     </repository>
 </repositories>
 
 <dependencies>
     <dependency>
-        <groupId>be4rjp</groupId>
-        <artifactId>blockstudio</artifactId>
-        <version>1.0-SNAPSHOT</version>
+        <groupId>com.github.Be4rJP</groupId>
+        <artifactId>BlockStudio</artifactId>
+        <version>-SNAPSHOT</version>
     </dependency>
-<dependencies>
+</dependencies>
 ```
 
 ### Step 2
