@@ -15,7 +15,7 @@ cube-data:
 ```
 
 #### version: 1
-This represents the version of the object data.
+You can set the version of the object data here.
 #### cube-data:
 The line below this is the data for each block that makes up the object.
 #### Material{STONE}
