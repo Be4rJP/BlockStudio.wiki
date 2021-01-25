@@ -12,7 +12,7 @@ bsObject.setDirection(direction);
 
 bsObject.setBaseLocation(location);
 
-bsObject.move(); //MOVE!!
+bsObject.move(); //You did it!!
 
 ```
 There are several other ways to specify the orientation of an object.
