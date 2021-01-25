@@ -11,7 +11,7 @@ BlockStudioAPI api = BlockStudio.getBlockStudioAPI();
 ### Create a object data
 First, create ObjectData, and then use it to create a BSObject.
 
-You can create the object data from blocks in as follows.
+You can create an object data from blocks in as follows.
 ```Java
 String dataName; //Object data's name.
 Location baseLocation; //Location of center.
@@ -19,7 +19,7 @@ List<Block> blockList; //List of blocks to be converted to ObjectData.
 
 ObjectData objectData = api.createObjectDataFromBlocks(dataName, baseLocation, blockList);
 ```
-How to create ObjectData can be found [here](https://be4rjp.github.io/BlockStudio/javadoc/be4rjp/blockstudio/api/BlockStudioAPI.html).
+Other ways can be found [here](https://be4rjp.github.io/BlockStudio/javadoc/be4rjp/blockstudio/api/BlockStudioAPI.html).
 
 ***
 
