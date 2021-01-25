@@ -19,7 +19,7 @@ List<Block> blockList; //List of blocks to be converted to ObjectData.
 
 ObjectData objectData = api.createObjectDataFromBlocks(dataName, baseLocation, blockList);
 ```
-Other ways can be found [here](https://be4rjp.github.io/BlockStudio/javadoc/be4rjp/blockstudio/api/BlockStudioAPI.html).
+For other methods, see [here](https://be4rjp.github.io/BlockStudio/javadoc/be4rjp/blockstudio/api/BlockStudioAPI.html).
 
 ***
 
