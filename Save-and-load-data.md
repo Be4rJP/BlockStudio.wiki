@@ -3,7 +3,7 @@ ObjectData can be saved in the following way.
 ```Java
 ObjectData objectData; //Created ObjectData
 
-objectData.saveFile(); //Save as yml file.
+objectData.saveFile(); //And save as yml file.
 ```
 ObjectData is saved in yml format.
 The yml file will be output to /plugins/BlockStudio/Objects/.
