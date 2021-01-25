@@ -28,3 +28,5 @@ Setting this name will allow Optifine's CIT to be used.
 This is the relative coordinate from the center of the object to which this block belongs.
 #### Angle{0.0, 0.0, 0.0}
 This is the tilt of the object to which this block belongs, relative to the reference axis, in Euler angles of the armor stand.
+
+![Example of creating an object by loading example.yml.](https://i.imgur.com/G2yC8N1.png)
