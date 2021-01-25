@@ -1,7 +1,7 @@
 ### Save a object data
 ObjectData can be saved in the following way.
 ```Java
-ObjectData objectData; //Created object's data.
+ObjectData objectData; //Created ObjectData
 
 objectData.saveFile(); //Save as yml file.
 ```
