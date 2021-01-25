@@ -17,9 +17,9 @@ cube-data:
 #### version: 1
 You can set the version of the object data here.
 #### cube-data:
-The line below this is the data for each block that makes up the object.
+The information below is about the data for each blocks that make up the object.
 #### Material{STONE}
-This represents the material of this block.
+This is the material of this block.
 #### ItemName{}
 This is the item name of the block to be spawned.
 Setting this name will allow Optifine's CIT to be used.
