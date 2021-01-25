@@ -25,5 +25,5 @@ api.loadAllObjectData(); //Load and convert all yml files.
 //specify "object" as the argument.
 ObjectData objectData = api.getObjectData("dataName");
 
-//Your own codes here.
+//Write your own codes here.
 ```
