@@ -26,7 +26,7 @@ Setting this name will allow Optifine's CIT to be used.
 #### Relative{0, 0, 0}
 This is the relative coordinate from the center of the object to which this block belongs.
 #### Angle{0.0, 0.0, 0.0}
-This is the tilt of this block, expressed using the Euler angles of the armor stand.
+This is the tilt of this block, expressed by the Euler angles of the armor stand.
 
 ***
 
