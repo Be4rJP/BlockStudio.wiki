@@ -4,7 +4,7 @@ This api allows you to export the object data to a yml file, but in addition you
 This section introduces the rules for saving the yml file.
 
 ```yml
-#example.yml
+#/plugins/BlockStudio/Objects/example.yml
 
 version: 1
 cube-data:
