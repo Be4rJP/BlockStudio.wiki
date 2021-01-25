@@ -34,6 +34,6 @@ boolean useBukkitArmorStand; //Whether to use BukkitArmorStand. If you specify t
 //If you specified true for useBukkitArmorStand, then it will spawn when the BSObject is created.
 BSObject bsObject = api.createObjectFromObjectData(objectName, baseLocation, objectData, useBukkitArmorStand);
 
-//If you specified false for useBukkitArmorStand, then it will spawn when call this method.
+//If you specified false for useBukkitArmorStand, then it will spawn when this method is called.
 bsObject.startTaskAsync(40);
 ```
