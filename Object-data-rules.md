@@ -1,5 +1,5 @@
 ### yml file rules
-This api allows you to export the object data to a yml file, but in addition you can edit it.
+Not only this api allows you to export the object data to a yml file, but also you can edit it.
 
 This section introduces the rules for saving the yml file.
 
