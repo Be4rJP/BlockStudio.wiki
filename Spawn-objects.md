@@ -14,7 +14,7 @@ First, create ObjectData, and then use it to create a BSObject.
 An ObjectData can be created from blocks as follows.
 ```Java
 String dataName; //Object data's name.
-Location baseLocation; //Location of center.
+Location baseLocation; //Coordinate of object.
 List<Block> blockList; //List of blocks to be converted to ObjectData.
 
 ObjectData objectData = api.createObjectDataFromBlocks(dataName, baseLocation, blockList);
@@ -27,7 +27,7 @@ You can find alternative ways [here](https://be4rjp.github.io/BlockStudio/javado
 You can create a BSObject from the created ObjectData and spawn it.
 ```Java
 String objectName;
-Location baseLocation; //Object's center location.
+Location baseLocation; //Coordinate of object.
 ObjectData objectData; //Created object data.
 boolean useBukkitArmorStand; //Whether to use BukkitArmorStand. If you specify true for this, you will not be able to move the object asynchronously.
 
