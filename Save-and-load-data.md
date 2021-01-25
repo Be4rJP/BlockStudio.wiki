@@ -7,7 +7,8 @@ objectData.saveFile(); //And save as yml file.
 ```
 ObjectData is saved in yml format.
 The yml file will be outputted to /plugins/BlockStudio/Objects/.
-(It will be saved as object "data's name + .yml".)
+
+*It will be saved as object "data's name + .yml".
 
 ***
 
