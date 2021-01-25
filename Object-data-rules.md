@@ -30,5 +30,5 @@ This is the tilt of the object to which this block belongs, relative to the refe
 
 ***
 
-#### Image of the object generated from example.yml
+#### Image of an object generated from example.yml
 ![Example of creating an object by loading example.yml.](https://i.imgur.com/G2yC8N1.png)
