@@ -28,7 +28,7 @@ repositories {
     url 'https://jitpack.io'
   }
   dependencies {
-    compile group: 'com.github.Be4rJP', name: 'BlockStudio', version: '-SNAPSHOT'
+    compile group: 'com.github.Be4rJP', name: 'BlockStudio', version: 'v1.0.2'
   }
 }
 ```
