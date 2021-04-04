@@ -14,7 +14,8 @@ Add this to your maven pom.xml
     <dependency>
         <groupId>com.github.Be4rJP</groupId>
         <artifactId>BlockStudio</artifactId>
-        <version>-SNAPSHOT</version>
+        <version>v1.0.2</version>
+        <scope>provided</scope>
     </dependency>
 </dependencies>
 ```
